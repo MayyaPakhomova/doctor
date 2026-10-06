@@ -188,21 +188,21 @@ wysiwygVideos.forEach((wysiwygVideo) => {
 });
 
 
-window.addEventListener('load', () => {
-  const lenis = new Lenis({
-    lerp: 0.08,
-    smoothWheel: true,
-    wheelMultiplier: 0.9,
-    touchMultiplier: 1
-  });
+// window.addEventListener('load', () => {
+//   const lenis = new Lenis({
+//     lerp: 0.08,
+//     smoothWheel: true,
+//     wheelMultiplier: 0.9,
+//     touchMultiplier: 1
+//   });
 
-  function raf(time) {
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-  }
+//   function raf(time) {
+//     lenis.raf(time);
+//     requestAnimationFrame(raf);
+//   }
 
-  requestAnimationFrame(raf);
-});
+//   requestAnimationFrame(raf);
+// });
 const doctorSingle = document.querySelector('.doctor-single');
 const doctorInfoAside = document.querySelector('.doctor-info__aside');
 if (doctorSingle && doctorInfoAside) {

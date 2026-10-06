@@ -122,4 +122,5 @@ include $_SERVER['DOCUMENT_ROOT'] . '/data.php';
 </symbol>
 </svg>
 
-<body data-light_theme>
+<!-- <body data-light_theme> -->
+  <body>

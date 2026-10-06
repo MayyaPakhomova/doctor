@@ -28,18 +28,6 @@ html {
   }
 }
 
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
 body {
   display: flex;
   flex-direction: column;
@@ -104,14 +92,16 @@ h1,
 h2,
 .h2,
 h3,
-.h3 {
+.h3,
+h4,
+.h4 {
   margin: 0;
   padding: 0;
   font-family: $font-family-secondary;
   font-weight: 500;
   line-height: 105%;
   text-transform: uppercase;
-  color: var(--dark-secondary);
+  color: var(--dark);
 }
 h1,
 .h1 {
@@ -126,3 +116,7 @@ h3,
   @include h3;
 }
 
+h4,
+.h4 {
+  @include h4;
+}

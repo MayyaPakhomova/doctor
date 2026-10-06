@@ -24,16 +24,24 @@
       background-color: rgba(var(--accent-rgb), 0.35);
     }
   }
+&__items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
 
-  &__items {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem;
+  .services-catalog-card {
+    width: calc((100% - 2rem) / 2);
+    flex: 0 0 calc((100% - 2rem) / 2);
+  }
 
-    @include md {
-      grid-template-columns: 1fr;
+  @include md {
+    .services-catalog-card {
+      width: 100%;
+      flex-basis: 100%;
     }
   }
+}
 }
 
 .services-catalog-card {

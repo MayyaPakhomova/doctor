@@ -3,7 +3,7 @@
 .advantages {
   padding         : 3rem 0;
     background: linear-gradient(to bottom, var(--bg-light), rgba(var(--accent-light-rgb ), 0.25));
-    
+
 
   &__list {
     display              : grid;
@@ -36,7 +36,7 @@
     }
 
     @include xs {
-      padding    : 2rem 0;
+      padding    : 2rem 1.5rem;
       border-left: 0;
 
       &:not(:last-child) {

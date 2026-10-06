@@ -189,7 +189,8 @@
     @include border-radius(1.6, 1.2);
   }
   &--article {
-    h1,h2 {
+    h1,
+    h2 {
       font-size: 3rem;
       @include main {
         font-size: 2.6rem;
@@ -219,6 +220,32 @@
     }
     figure {
       margin-bottom: 2.5rem;
+    }
+  }
+  .service-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.6rem;
+    margin: 3rem 0;
+    @include xs {
+      grid-template-columns: 1fr;
+    }
+    &__item {
+      min-width: 0;
+      padding: 2rem;
+      border: 0.1rem solid var(--border);
+      background: var(--white);
+      @include border-radius(1.2, 1);
+      &:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        @include xs {
+          grid-column: auto;
+          padding: 2rem 1.2rem;
+        }
+      }
+    }
+    &__title{
+      margin-bottom: 1rem;
     }
   }
 }

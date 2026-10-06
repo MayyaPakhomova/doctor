@@ -9,7 +9,6 @@ import {
   FileText,
   Handshake,
   ArrowUpRight,
-  SquareCheckBig,
   Smile,
   ChevronDown,
   ArrowRight,
@@ -34,6 +33,12 @@ WalletCards,
 Star,
     CalendarDays,
     SquareCheckBig,
+        Stethoscope,
+    Bone,
+    Sparkles,
+    HeartPulse,
+    Route,
+    MoonStar
 } from 'lucide';
 
 createIcons({
@@ -48,7 +53,6 @@ createIcons({
     ScanSearch,
     FileText,
     Handshake,
-    SquareCheckBig,
     ChevronDown,
     ArrowRight,
     ArrowLeft,
@@ -73,5 +77,11 @@ WalletCards,
 Star,
     CalendarDays,
     SquareCheckBig,
+        Stethoscope,
+    Bone,
+    Sparkles,
+    HeartPulse,
+    Route,
+    MoonStar
   },
 });

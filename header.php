@@ -1,4 +1,5 @@
- <header class="header header__white" data-header> <!--header__white -->
+ <!-- <header class="header header__white" data-header> -->
+   <header class="header" data-header>
    <div class="header__top">
      <div class="container">
        <div class="header__top-container">

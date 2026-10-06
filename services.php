@@ -101,79 +101,22 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
 <section class="services-catalog section">
   <div class="container">
     <div class="services-catalog__heading top-title">
-      <h2>
-        Услуги клиники
-      </h2>
+      <h2>Услуги клиники</h2>
 
       <div class="top-title__text text-format text-clean">
         Все основные направления стоматологической помощи в одной клинике.
       </div>
     </div>
-
     <div class="services-catalog__groups">
       <div class="services-catalog__group">
-        <h3 class="services-catalog__group-title">
-          С чего начать
-        </h3>
+        <h3 class="services-catalog__group-title">Лечение и профилактика</h3>
 
         <div class="services-catalog__items">
           <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Приём и консультация"></a>
+            <a class="services-catalog-card__link" href="#" aria-label="Терапия"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small h3-small">
-                Приём и консультация
-              </h3>
-
-              <div class="services-catalog-card__icon">
-                <i data-lucide="arrow-up-right"></i>
-              </div>
-            </div>
-
-            <ul class="services-catalog-card__links">
-              <li><a href="#">Терапевт</a></li>
-              <li><a href="#">Хирург</a></li>
-              <li><a href="#">Ортопед</a></li>
-              <li><a href="#">Ортодонт</a></li>
-            </ul>
-          </div>
-
-          <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Диагностика и рентген"></a>
-
-            <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">
-                Диагностика и рентген
-              </h3>
-
-              <div class="services-catalog-card__icon">
-                <i data-lucide="arrow-up-right"></i>
-              </div>
-            </div>
-
-            <ul class="services-catalog-card__links">
-              <li><a href="#">Прицельный снимок</a></li>
-              <li><a href="#">ОПТГ</a></li>
-              <li><a href="#">КТ</a></li>
-              <li><a href="#">3D-сканирование</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="services-catalog__group">
-        <h3 class="services-catalog__group-title">
-          Лечение и здоровье зубов
-        </h3>
-
-        <div class="services-catalog__items">
-          <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Терапия и эндодонтия"></a>
-
-            <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">
-                Терапия и эндодонтия
-              </h3>
+              <h3 class="services-catalog-card__title h3-small">Терапия</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -183,18 +126,15 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             <ul class="services-catalog-card__links">
               <li><a href="#">Лечение кариеса</a></li>
               <li><a href="#">Лечение пульпита</a></li>
-              <li><a href="#">Лечение каналов</a></li>
-              <li><a href="#">Лечение под микроскопом</a></li>
+              <li><a href="#">Восстановление зуба</a></li>
             </ul>
           </div>
 
           <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Гигиена и пародонтология"></a>
+            <a class="services-catalog-card__link" href="#" aria-label="Гигиена"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">
-                Гигиена и пародонтология
-              </h3>
+              <h3 class="services-catalog-card__title h3-small">Гигиена</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -202,23 +142,37 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             </div>
 
             <ul class="services-catalog-card__links">
-              <li><a href="#">Профессиональная гигиена</a></li>
-              <li><a href="#">Отбеливание зубов</a></li>
-              <li><a href="#">Лечение дёсен</a></li>
-              <li><a href="#">Лечение на аппарате Vector</a></li>
+              <li><a href="#">Профессиональная гигиена полный комплекс</a></li>
+            </ul>
+          </div>
+
+          <div class="services-catalog-card">
+            <a class="services-catalog-card__link" href="#" aria-label="Комфорт"></a>
+
+            <div class="services-catalog-card__top">
+              <h3 class="services-catalog-card__title h3-small">Комфорт</h3>
+
+              <div class="services-catalog-card__icon">
+                <i data-lucide="arrow-up-right"></i>
+              </div>
+            </div>
+
+            <ul class="services-catalog-card__links">
+              <li><a href="#">Лечение зубов под седацией</a></li>
             </ul>
           </div>
         </div>
       </div>
+
       <div class="services-catalog__group">
-        <h3 class="services-catalog__group-title">Хирургия</h3>
+        <h3 class="services-catalog__group-title">Восстановление зубов</h3>
 
         <div class="services-catalog__items">
           <div class="services-catalog-card">
             <a class="services-catalog-card__link" href="#" aria-label="Хирургия"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">Хирургическая стоматология</h3>
+              <h3 class="services-catalog-card__title h3-small">Хирургия</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -226,18 +180,22 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             </div>
 
             <ul class="services-catalog-card__links">
+              <li><a href="#">Имплантация зубов</a></li>
               <li><a href="#">Удаление зубов</a></li>
-              <li><a href="#">Удаление зубов мудрости</a></li>
-              <li><a href="#">Синус-лифтинг</a></li>
+              <li><a href="#">Удаление зуба мудрости</a></li>
               <li><a href="#">Костная пластика</a></li>
+              <li><a href="#">Синус-лифтинг</a></li>
+              <li><a href="#">Тоннельная пластика</a></li>
+              <li><a href="#">Пластика мягких тканей</a></li>
+              <li><a href="#">All-on-4/6</a></li>
             </ul>
           </div>
 
           <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Челюстно-лицевая хирургия"></a>
+            <a class="services-catalog-card__link" href="#" aria-label="Ортопедия"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">Челюстно-лицевая хирургия</h3>
+              <h3 class="services-catalog-card__title h3-small">Ортопедия</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -245,26 +203,25 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             </div>
 
             <ul class="services-catalog-card__links">
-              <li><a href="#">Пластика десны</a></li>
-              <li><a href="#">Пластика альвеолярного гребня</a></li>
-              <li><a href="#">Удаление кист</a></li>
-              <li><a href="#">Костная регенерация</a></li>
+              <li><a href="#">Виниры</a></li>
+              <li><a href="#">Люминиры</a></li>
+              <li><a href="#">Коронка из циркония</a></li>
+              <li><a href="#">Коронка на имплантате</a></li>
+              <li><a href="#">Съёмные протезы</a></li>
             </ul>
           </div>
-
-
         </div>
       </div>
+
       <div class="services-catalog__group">
-        <h3 class="services-catalog__group-title">Восстановление зубов</h3>
+        <h3 class="services-catalog__group-title">Эстетика и коррекция улыбки</h3>
 
         <div class="services-catalog__items">
-
           <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Имплантация"></a>
+            <a class="services-catalog-card__link" href="#" aria-label="Ортодонтия"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">Имплантация</h3>
+              <h3 class="services-catalog-card__title h3-small">Ортодонтия</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -272,18 +229,18 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             </div>
 
             <ul class="services-catalog-card__links">
-              <li><a href="#">Straumann</a></li>
-              <li><a href="#">Dentium</a></li>
-              <li><a href="#">All-on-4</a></li>
-              <li><a href="#">All-on-6</a></li>
+              <li><a href="#">Брекеты</a></li>
+              <li><a href="#">Элайнеры</a></li>
+              <li><a href="#">Пластинки</a></li>
+              <li><a href="#">Расширение челюсти</a></li>
             </ul>
           </div>
 
           <div class="services-catalog-card">
-            <a class="services-catalog-card__link" href="#" aria-label="Протезирование"></a>
+            <a class="services-catalog-card__link" href="#" aria-label="Отбеливание"></a>
 
             <div class="services-catalog-card__top">
-              <h3 class="services-catalog-card__title h3-small">Протезирование</h3>
+              <h3 class="services-catalog-card__title h3-small">Отбеливание</h3>
 
               <div class="services-catalog-card__icon">
                 <i data-lucide="arrow-up-right"></i>
@@ -291,10 +248,8 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
             </div>
 
             <ul class="services-catalog-card__links">
-              <li><a href="#">Коронки</a></li>
-              <li><a href="#">Виниры</a></li>
-              <li><a href="#">Съёмное протезирование</a></li>
-              <li><a href="#">Протезирование на имплантах</a></li>
+              <li><a href="#">Лазерное отбеливание</a></li>
+              <li><a href="#">Отбеливание светом</a></li>
             </ul>
           </div>
         </div>
