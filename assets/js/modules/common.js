@@ -133,19 +133,23 @@ wysiwygVideos.forEach((wysiwygVideo) => {
   }
 });
 
-
-// window.addEventListener('load', () => {
-//   const lenis = new Lenis({
-//     lerp: 0.08,
-//     smoothWheel: true,
-//     wheelMultiplier: 0.9,
-//     touchMultiplier: 1
-//   });
-
-//   function raf(time) {
-//     lenis.raf(time);
-//     requestAnimationFrame(raf);
-//   }
-
-//   requestAnimationFrame(raf);
-// });
+  /* -------------------------
+   Для слабовидящих
+  -------------------------- */
+  document.addEventListener('DOMContentLoaded', function () {
+    new isvek.Bvi({
+      target: '.bvi-open',
+      theme: 'white',
+      fontFamily: 'arial',
+      fontSize: 16,
+      letterSpacing: 'normal',
+      lineHeight: 'normal',
+      images: 'grayscale',
+      speech: true,
+      panelFixed: true,
+      panelHide: false,
+      reload: false,
+      lang: 'ru-RU',
+      copyright: true
+    });
+  });

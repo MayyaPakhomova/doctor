@@ -1,0 +1,139 @@
+[
+  {
+    "key": "group_services_advantages",
+    "title": "Преимущества — услуги",
+    "fields": [
+      {
+        "key": "field_services_advantages",
+        "label": "Преимущества",
+        "name": "services_advantages",
+        "type": "group",
+        "required": 0,
+        "wrapper": {
+          "width": "",
+          "class": "",
+          "id": ""
+        },
+        "layout": "block",
+        "sub_fields": [
+          {
+            "key": "field_services_advantages_items",
+            "label": "Преимущества",
+            "name": "items",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": {
+              "width": "",
+              "class": "",
+              "id": ""
+            },
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_services_advantages_item_title",
+            "button_label": "Добавить преимущество",
+            "rows_per_page": 20,
+            "sub_fields": [
+              {
+                "key": "field_services_advantages_item_icon",
+                "label": "Иконка",
+                "name": "icon",
+                "type": "select",
+                "required": 1,
+                "wrapper": {
+                  "width": "30",
+                  "class": "",
+                  "id": ""
+                },
+                "choices": {
+                  "settings": "Оборудование",
+                  "shield-check": "Безопасность",
+                  "users": "Команда",
+                  "users-round": "Специалисты",
+                  "map-pin": "Расположение",
+                  "medal": "Опыт",
+                  "gem": "Качество",
+                  "badge-check": "Надёжность",
+                  "handshake": "Доверие",
+                  "smile": "Улыбка",
+                  "layout-grid": "Комплексный подход",
+                  "list-checks": "План лечения",
+                  "scan-search": "Диагностика",
+                  "scan-line": "Сканирование",
+                  "scan-eye": "Осмотр",
+                  "network": "Командная работа",
+                  "clock-3": "Время",
+                  "award": "Достижения",
+                  "graduation-cap": "Квалификация",
+                  "activity": "Здоровье",
+                  "calendar-days": "Запись",
+                  "stethoscope": "Медицина",
+                  "sparkles": "Эстетика",
+                  "heart-pulse": "Забота",
+                  "route": "Этапы лечения",
+                  "moon-star": "Комфорт / седация"
+                },
+                "default_value": false,
+                "return_format": "value",
+                "multiple": 0,
+                "allow_null": 0,
+                "ui": 1,
+                "ajax": 0,
+                "placeholder": "Выберите иконку",
+                "parent_repeater": "field_services_advantages_items"
+              },
+              {
+                "key": "field_services_advantages_item_title",
+                "label": "Заголовок",
+                "name": "title",
+                "type": "text",
+                "required": 1,
+                "wrapper": {
+                  "width": "70",
+                  "class": "",
+                  "id": ""
+                },
+                "default_value": "",
+                "parent_repeater": "field_services_advantages_items"
+              },
+              {
+                "key": "field_services_advantages_item_text",
+                "label": "Текст",
+                "name": "text",
+                "type": "textarea",
+                "required": 1,
+                "wrapper": {
+                  "width": "",
+                  "class": "",
+                  "id": ""
+                },
+                "rows": 3,
+                "new_lines": "",
+                "parent_repeater": "field_services_advantages_items"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "page"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0
+  }
+]

@@ -1,5 +1,5 @@
 const header = document.querySelector('[data-header]');
-
+const staticHeader = document.body.hasAttribute('data-header-static');
 if (header) {
   const headerTop = header.querySelector('.header__top');
   const headerBottom = header.querySelector('[data-header-bottom]');
@@ -94,6 +94,12 @@ const setHeaderSizes = () => {
   };
 
 const handleHeaderScroll = () => {
+  if (staticHeader) {
+    header.classList.remove('fixed');
+    headerBottom?.classList.remove('fixed');
+    return;
+  }
+
   const fixedOffset = hero
     ? hero.offsetHeight - (headerBottom?.offsetHeight || 0)
     : 300;

@@ -59,6 +59,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
 <script src="/assets/js/swiper-bundle.min.js"></script>
 <script src="/assets/js/lucide.min.js"></script>
+<script src="/assets/js/bvi.min.js"></script>
 <script src="https://api-maps.yandex.ru/2.1/?apikey=da96db6b-61ec-45aa-8e05-6403ef6523d5&lang=ru_RU" type="text/javascript"></script>
 <script src="/assets/js/index.js?ver=<?= date('d_H_i_s') ?>"></script>
 </body>

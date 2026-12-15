@@ -1,5 +1,5 @@
  <!-- <header class="header header__white" data-header> -->
-   <header class="header" data-header>
+   <header class="header" data-header><!--data-header-static-->
    <div class="header__top">
      <div class="container">
        <div class="header__top-container">
@@ -10,7 +10,7 @@
    <div class="header__bottom" data-header-bottom>
      <div class="container">
        <div class="header__bottom-container">
-         <a class="header__logo" href="/"><span class="header__logo-main"> MDC </span><span class="header__logo-caption"> Moscow<br>Dental<br>Clinic </span></a>
+         <a class="header__logo bvi-hide" href="/"><span class="header__logo-main"> MDC </span><span class="header__logo-caption"> Moscow<br>Dental<br>Clinic </span></a>
          <!-- <a class="header__emblem" href="/">
           <span class="header__emblem-center">MDC</span>
           <svg class="header__emblem-text" viewBox="0 0 100 100">
@@ -137,6 +137,7 @@
              <li class="header__item"><a class="header__link" href="/nashi-raboty/"> Наши работы </a></li>
              <li class="header__item"><a class="header__link" href="/otzyvy/"> Отзывы </a></li>
              <li class="header__item"><a class="header__link" href="/kontakty/"> Контакты </a></li>
+                 <button  class="header__icon header__eye bvi-open" aria-label="Версия для слабовидящих" title="Версия для слабовидящих"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button>
            </ul>
            <div class="header__mobile-info"><a class="header__mobile-address" href="https://yandex.ru/maps/-/CTdNUTJR" target="_blank" rel="noopener"> Москва, ул. Вавилова, д. 79 к. 1 </a> </a><span class="header__mobile-schedule"> Ежедневно с 10:00 до 22:00 </span><a class="header__mobile-phone" href="tel:+74993978888"> +7 499 397 88 88 </a></div>
          </nav>

@@ -1,0 +1,200 @@
+@use 'base/index'as *;
+
+.price-hero {
+  @include mini-page-official;
+
+  & {
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .top-title__text {
+    a {
+      display: inline;
+      font-style: italic;
+      color: var(--accent);
+
+      @include hover {
+        opacity: 0.7;
+      }
+    }
+  }
+
+  h1 {
+    text-align: left
+  }
+}
+
+.prices {
+
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(22rem, .27fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 3rem;
+
+    @include main {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+
+  &__sidebar {
+    position: sticky;
+    top: calc(var(--header-bottom-height) + 2rem);
+    min-width: 0;
+    max-height: calc(100svh - var(--header-bottom-height) - 4rem);
+    overflow-y: auto;
+
+    @include main {
+      position: static;
+      max-height: none;
+      overflow: visible;
+
+      &::-webkit-scrollbar {
+        width: 1px;
+        height: 1px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: transparent;
+      }
+    }
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: 1rem;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: $border-radius-12;
+
+    @include main {
+      flex-direction: row;
+      gap: 1rem;
+      padding: 0;
+      overflow-x: auto;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &__nav-link {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    color: var(--dark);
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: $border-radius-5;
+    text-decoration: none;
+    cursor: pointer;
+
+    @include transition;
+
+    @include hover {
+      color: var(--accent);
+      border-color: var(--border);
+    }
+
+    &.is-active {
+      color: var(--accent);
+      background-color: var(--dark);
+      border-color: var(--dark);
+    }
+
+    @include main {
+      flex: 0 0 auto;
+      padding: 1.2rem 2rem;
+      background-color: var(--white);
+      border-color: var(--border);
+    }
+
+    @include xs {
+      padding: 1rem 1.2rem;
+    }
+  }
+
+  &__content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    min-width: 0;
+    margin-bottom: 2.4rem;
+  }
+
+  &__section {
+    padding: 3rem;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    scroll-margin-top: calc(var(--header-bottom-height) + 2rem);
+
+    @include border-radius(1.6, 1.2);
+
+    @include xs {
+      padding: 2rem 1.2rem;
+    }
+  }
+
+  &__title {
+    margin: 0 0 3rem;
+    color: var(--dark);
+  }
+
+  &__group {
+    &+& {
+      margin-top: 3rem;
+      padding-top: 2.4rem;
+      border-top: 1px solid var(--border);
+    }
+  }
+
+  &__group-title {
+    margin: 0 0 1rem;
+    color: var(--dark);
+  }
+
+  &__row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid var(--border);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    @include xs {
+      align-items: flex-start;
+      gap: 1rem;
+    }
+  }
+
+  &__name {
+    flex: 1;
+    min-width: 0;
+    color: var(--dark);
+  }
+
+  &__cost {
+    flex: 0 0 auto;
+    color: var(--accent);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+}

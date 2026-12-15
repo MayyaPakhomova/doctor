@@ -1,13 +1,10 @@
 @use 'mixin'as *;
 @use 'fonts'as *;
 @use 'variable'as *;
+
 .wysiwyg-component {
   h1 {
-    margin: 0 0 2rem;
-    @include h2;
-    &:not(:first-child) {
-      padding-top: 3.5rem;
-    }
+    font-size: 50rem;
   }
   h2 {
     margin: 0 0 2rem;
@@ -244,7 +241,7 @@
         }
       }
     }
-    &__title{
+    &__title {
       margin-bottom: 1rem;
     }
   }

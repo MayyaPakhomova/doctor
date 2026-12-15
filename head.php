@@ -15,6 +15,7 @@
   <title></title>
   <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
   <link rel="stylesheet" href="/assets/css/normalise.css" />
+     <link rel="stylesheet" href="assets/css/bvi.min.css" />
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <?php

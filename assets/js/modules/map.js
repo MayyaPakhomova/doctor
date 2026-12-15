@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
   ymaps.ready(function () {
     const myMap = new ymaps.Map('map', {
       center: [55.678913, 37.546616],
-      zoom: 17,
+      zoom: 16.2,
       controls: []
     });
 
@@ -16,9 +16,9 @@ document.addEventListener('DOMContentLoaded', function () {
       {},
       {
         iconLayout: 'default#image',
-      iconImageHref: '/wp-content/themes/moscowdentalclinic_theme/assets/img/security-pin.svg',
-        iconImageSize: [40, 40],
-        iconImageOffset: [-15, -44]
+        iconImageHref: '/wp-content/themes/moscowdentalclinic_theme/assets/img/security-pin.svg',
+        iconImageSize: [50, 50],
+        iconImageOffset: [-24, -50]
       }
     );
 
@@ -44,21 +44,32 @@ document.addEventListener('DOMContentLoaded', function () {
 
   mapContainer.appendChild(mapTitle);
 
-  mapContainer.onclick = function () {
+  let activated = false;
+
+  const activateMap = function () {
+    if (activated) return;
+    activated = true;
+
     mapElement.style.pointerEvents = 'auto';
-      mapContainer.setAttribute('data-lenis-prevent-wheel', '');
+    mapContainer.setAttribute('data-lenis-prevent-wheel', '');
 
     mapTitle.remove();
     styleElement.remove();
   };
 
+  mapContainer.addEventListener('click', activateMap);
+  mapContainer.addEventListener('pointerup', activateMap);
+
   mapContainer.onmousemove = function (event) {
+    if (activated) return;
+
     mapTitle.style.display = 'block';
     mapTitle.style.top = `${event.clientY - this.getBoundingClientRect().top + 20}px`;
     mapTitle.style.left = `${event.clientX - this.getBoundingClientRect().left + 20}px`;
   };
 
   mapContainer.onmouseleave = function () {
+    if (activated) return;
     mapTitle.style.display = 'none';
   };
 });

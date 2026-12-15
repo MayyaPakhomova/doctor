@@ -4,23 +4,21 @@
   &__route {
     display: grid;
     justify-content: space-between;
-    grid-template-columns: max-content minmax(0, 0.9fr);
+    grid-template-columns: max-content minmax(0, 1fr);
     align-items: stretch;
     height: 100%;
-    gap: 6rem;
+    gap: 3rem;
     padding: 3rem;
 
     @include main {
       justify-content: flex-start;
       height: auto;
-      gap: 4rem;
      display: flex;
      flex-direction: column;
       padding-top: 0;
 
     }
        @include xs{
-           gap: 3rem;
       padding: 3rem 1.2rem;
        padding-top: 0;
     }
@@ -29,20 +27,23 @@
 
 .contacts-route {
   min-width: 0;
-  align-self: center;
+    padding: 3rem;
+  border: 1px solid var(--border);
+  background-color: var(--bg-light);
+  @include border-radius(2.6, 1.2);
 
-  @include main {
-    align-self: start;
+  @include xs {
+    padding: 2.4rem 1.2rem;
   }
-
   &__title {
     margin-bottom: 2rem;
-    color: var(--light-soft);
+  color: var(--dark);
   }
 
   &__text {
     line-height: 1.7;
     margin-bottom: 4rem;
+      color: var(--text-muted);
      @include xs{
       margin-bottom: 3rem;
      }
@@ -53,7 +54,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 2rem;
-    color: var(--light-soft);
   }
 
 
@@ -68,9 +68,9 @@
     display: grid;
     grid-template-columns: 19rem 2.4rem;
     width: 100%;
-    align-items: center;
     gap: 2em;
-    color: var(--bg-light);
+    line-height: 1.1;
+
 
     svg {
       transition: all 0.4s ease;
@@ -81,16 +81,8 @@
       white-space: nowrap;
     }
 
-    &:last-child {
-      margin-bottom: 2rem;
-        @include xs{
-      margin-bottom:0;
-     }
-    }
-
     @include hover {
       color: var(--accent);
-
       svg {
         transform: translateX(4px);
       }
@@ -98,14 +90,17 @@
   }
 
   &__subtitle {
-    color: var(--light-bg);
+    color: var(--dark);
   }
 
   &__car {
+    margin-top: 3rem;
     display: flex;
     align-items: center;
     gap: 1.5rem;
-
+     @include xs{
+      margin-top: 1rem;
+     }
     svg {
       transition: all 0.4s ease;
     }
@@ -138,5 +133,31 @@
     width: 100%;
     height: 100%;
     min-height: inherit;
+  }
+}
+
+.contacts-map {
+  position: relative;
+
+  #contacts-map [class*='ground-pane'] {
+    filter: grayscale(.6) sepia(.1) saturate(.7) brightness(1.05);
+    transition: filter 0.4s ease;
+  }
+
+  .map__title {
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+
+  }
+
+  &.is-active {
+    #contacts-map [class*='ground-pane'] {
+      filter: none;
+    }
+
+    .map__title {
+      opacity: 0;
+    }
   }
 }

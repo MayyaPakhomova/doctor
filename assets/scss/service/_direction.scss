@@ -34,8 +34,9 @@
     @include border-radius(2, 1.4);
 
   &:only-child {
-      width: 100%;
-    flex-basis: 100%;
+      width: 70%;
+    flex-basis: 70%;
+    margin-right: auto;
   }
 
     &::before {

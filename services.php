@@ -9,7 +9,7 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
         <h1 class="services-hero__title"> Направления лечения </h1>
         <div class="services-hero__text text-format text-clean"> Комплексная стоматологическая помощь для взрослых и детей: от диагностики и лечения до имплантации, протезирования и исправления прикуса. </div><a class="button services-hero__button" href="#appointment"> Записаться на приём </a>
       </div>
-      <div class="services-hero__visual">
+      <!-- <div class="services-hero__visual">
         <div class="swiper services-hero__slider" data-services-slider>
           <div class="swiper-wrapper">
             <div class="swiper-slide services-hero__slide"><img src="assets/img/servises/dentistry.webp" alt="Лечение зубов"></div>
@@ -21,7 +21,12 @@ include $_SERVER['DOCUMENT_ROOT'] . '/header.php';
           </div>
         </div>
         <div class="services-hero__pagination"></div>
-      </div>
+      </div> -->
+       <div class="services-hero__visual">
+          <div class="services-hero__image">
+            <img src="assets/img/servises/dental-crown.webp" alt="Челюстно-лицевая хирургия">
+          </div>
+        </div>
     </div>
   </div>
 </section>

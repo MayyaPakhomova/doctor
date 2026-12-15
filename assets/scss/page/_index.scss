@@ -1,2 +1,4 @@
    @use 'police'as *;
-@forward 'not-found';
+   @forward 'not-found';
+   @forward 'work';
+   @forward 'price';

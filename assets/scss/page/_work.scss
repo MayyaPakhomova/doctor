@@ -1,0 +1,211 @@
+@use 'base/index'as *;
+
+.work-hero {
+  position  : relative;
+  overflow  : hidden;
+
+  .fluid-decor {
+    position: absolute;
+    inset: 0;
+    top: calc(1px - var(--header-height));
+    pointer-events: none;
+    z-index: 105;
+  }
+
+  .fluid-glow {
+    position: absolute;
+    top: 0;
+    right: -20rem;
+    width: 70rem;
+    height: 70rem;
+    background-color: rgba(var(--accent-rgb), .30);
+    filter: blur(12rem);
+    animation: glow-pulse 5s ease-in-out infinite;
+    pointer-events: none;
+    border-radius: 50%;
+
+    @supports (background: color-mix(in oklab, red, white)) {
+      background-color: color-mix(in oklab, var(--accent) 30%, transparent);
+    }
+
+    @include main {
+      top: 110rem;
+      right: -15rem;
+      width: 40rem;
+      height: 40rem;
+    }
+
+    @include xs {
+      display: none;
+    }
+  }
+&__section{
+  @include mini-page-official;
+  &{
+    padding-bottom: 0;
+  }
+
+}
+  &__content {
+    max-width: 90rem;
+  }
+
+  &__text {
+    max-width: 75rem;
+  }
+   h1 {
+    text-align: left
+  }
+}
+
+.work {
+  position: relative;
+  overflow: hidden;
+
+  &__filters {
+    scroll-margin-top: 3rem;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    overflow-x: auto;
+
+    &::-webkit-scrollbar {
+      width: 1px;
+      height: 1px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: transparent;
+    }
+
+
+  }
+
+  &__filter {
+    flex: 0 0 auto;
+    padding: 1.2rem 2rem;
+    color: var(--dark);
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: $border-radius-5;
+    white-space: nowrap;
+    cursor: pointer;
+
+    @include hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    &.is-active {
+      color: var(--accent);
+      background-color: var(--dark);
+      border-color: var(--dark);
+    }
+
+    @include xs {
+      padding: 1rem 1.5rem;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.4rem;
+
+    @include main {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include sm {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+  }
+
+  &__more[hidden],
+  &__bottom:has(&__more[hidden]) {
+    display: none;
+  }
+}
+
+.work-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 2rem 2rem 3rem;
+  background: var(--dark);
+  overflow: hidden;
+
+  @include safe-gap-column(3rem, 2rem);
+
+  & {
+    @include border-radius(1.6, 1.2);
+  }
+
+  @include xs {
+    padding: 1.2rem 1.2rem 2rem;
+  }
+
+
+  &[hidden] {
+    display: none;
+  }
+  &__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    color: var(--light-soft);
+    line-height: 1.7;
+
+    @include safe-gap-column(1.5rem);
+  }
+
+  &__category {
+    align-self: flex-start;
+    padding: 0;
+    color: var(--accent);
+    background: transparent;
+    border: 0;
+    font: inherit;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+
+    @include hover {
+      color: var(--white);
+    }
+  }
+
+  &__title {
+    color: var(--light-soft);
+  }
+
+  &__text {
+    max-width: 50rem;
+    color: rgba(var(--white-rgb),0.7);
+  }
+
+  &__compare {
+    width: 100%;
+    aspect-ratio: 1.35 / 1;
+    overflow: hidden;
+
+    @include border-radius(1.4, 1);
+
+    @include xs {
+      aspect-ratio: 1.2 / 1;
+    }
+  }
+}
